@@ -10,6 +10,13 @@ npm run dev
 
 ## CHANGE LOG
 
+## ver 0.6.0 - nowy lekarz Ruslan Viarshytski
+
+    dodany nowy lekarz do zespołu (`data/doctorsList.json`):
+    - Ruslan Viarshytski (lekarz stomatolog) wstawiony po Mariusz Tomasiak
+    - ikona: `/photos/team/ruslanViarhytskiIcon.png`
+    - zdjęcie: `/photos/team/ruslanViarhytski.jpg`
+
 ## ver 0.5.9 - gallery order update
 
     zmiana kolejności w galerii aparatów (`data/gallery.json`):
