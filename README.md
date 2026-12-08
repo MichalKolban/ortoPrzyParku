@@ -10,6 +10,13 @@ npm run dev
 
 ## CHANGE LOG
 
+## ver 0.6.1 - nowa higienistka Roksana Kordalska
+
+    dodana nowa higienistka do zespołu (`data/hygieneStaff.json`):
+    - Roksana Kordalska (higienistka stomatologiczna) wstawiona alfabetycznie po nazwisku
+    - ikona i zdjęcie: `/photos/team/defaultPersonIcon.png`
+    - kolejność całej listy higienistek ustawiona alfabetycznie po nazwisku, id przenumerowane 1–7
+
 ## ver 0.6.0 - nowy lekarz Ruslan Viarshytski
 
     dodany nowy lekarz do zespołu (`data/doctorsList.json`):

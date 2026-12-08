@@ -18,6 +18,14 @@
     },
     {
       "id": 3,
+      "name": "Roksana Kordalska",
+      "icon": "/photos/team/defaultPersonIcon.png",
+      "photo": "/photos/team/defaultPersonIcon.png",
+      "title": "HIGIENISTKA STOMATOLOGICZNA",
+      "description": "Obecnie kształci się na kierunku higienistka stomatologiczna i stale rozwija swoje umiejętności podczas kursów oraz szkoleń. W pracy stawia na dokładność, delikatność i dobrą energię, dzięki czemu nawet najbardziej zestresowani pacjenci szybko czują się na fotelu swobodnie. Swoje obowiązki wykonuje z prawdziwą pasją, a największą satysfakcję daje jej wspieranie pacjentów na każdym etapie leczenia ortodontycznego i budowanie u nich zdrowych nawyków. Wolny czas najchętniej spędza aktywnie. Sport i ruch to jej sposób na dobrą energię każdego dnia."
+    },
+    {
+      "id": 4,
       "name": "Marta Kot",
       "icon": "/photos/team/martaKotIcon.png",
       "photo": "/photos/team/martaKot.jpg",
@@ -25,7 +33,7 @@
       "description": "Absolwentka studiów II stopnia na kierunku kosmetologia na Pomorskim Uniwersytecie Medycznym. Dyplomowana higienistka stomatologiczna z doświadczeniem w zakresie higieny oraz pracy z lekarzem. Stale poszerza swoją wiedzę uczestnicząc w kursach i szkoleniach dotyczących higieny jamy ustnej i profilaktyki stomatologicznej oraz ortodoncji. Zdobyta tam wiedza oraz holistyczne spojrzenie na problemy zdrowotne są wykorzystywane w codziennej pracy. Prywatnie jest miłośniczką zwierząt. W wolnych chwilach uwielbia piec ciasta, oglądać filmy oraz spacerować. W gabinecie oprócz czynnej asysty i wykonywania zabiegów higienizacyjnych zajmuje się również koordynowaniem naszego personelu medycznego. Jej codzienna obecność pozwala usprawnić wewnętrzną pracę gabinetu i realizować codzienne plany. Ponadto odpowiedzialna jest za media społecznościowe Ortodoncji Przy Parku."
     },
     {
-      "id": 4,
+      "id": 5,
       "name": "Agnieszka Kryszak",
       "icon": "/photos/team/agnieszkaKryszakIcon.png",
       "photo": "/photos/team/agnieszkaKryszak.jpg",
@@ -33,7 +41,7 @@
       "description": "Dyplomowana higienistka stomatologiczna. Czynnie asystuje przy zabiegach stomatologicznych i ortodontycznych a także zabiegach implantologicznych i chirurgicznych. Łatwo nawiązuje relacje z pacjentami, jest osobą cierpliwą i życzliwą. Chętnie się rozwija i poszerza swoje kwalifikacje na szkoleniach i kursach. W czasie wolnym lubi czytać książki i spędzać czas na łonie natury."
     },
     {
-      "id": 5,
+      "id": 6,
       "name": "Natalia Olejniczak",
       "icon": "/photos/team/nataliaOlejniczakIcon.png",
       "photo": "/photos/team/nataliaOlejniczak.jpg",
@@ -41,7 +49,7 @@
       "description": "Dyplom higienistki stomatologicznej uzyskała w 2022 roku, obecnie kształci się na kierunku technik sterylizacji medycznej. Jest czynną asystentką chirurgiczną, głównie przy zabiegach implantologicznych. Nieustannie doskonali swoje umiejętności, biorąc udział w szkoleniach. Zawsze stara się, aby wizyta odbyła się w komfortowej i przyjaznej atmosferze. W wolnym czasie lubi czytać kryminały i jest aktywną fanką sportów motorowych - szczególnie żużla."
     },
     {
-      "id": 6,
+      "id": 7,
       "name": "Katarzyna Panufnik",
       "icon": "/photos/team/katarzynaPanufnikIcon.png",
       "photo": "/photos/team/katarzynaPanufnik.jpg",
