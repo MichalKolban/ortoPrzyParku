@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "montserrat",
+        "createdAt": "2026-12-22T15:17:29.167Z",
+        "reason": "established project font, intentional client choice present throughout the entire codebase"
+      }
+    ]
+  }
+}

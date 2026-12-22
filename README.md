@@ -10,6 +10,24 @@ npm run dev
 
 ## CHANGE LOG
 
+## ver 0.6.3 - dependency updates
+
+    aktualizacja bezpiecznych zależności (patch/minor):
+    - next / @next/env / eslint-config-next: 16.4.6 → 16.5.3
+    - eslint: 10.15.0 → 10.17.0
+    - date-fns: 4.1.0 → 4.4.0
+    - prettier: 3.7.4 → 3.10.3
+    - po aktualizacji Next.js wymagane usunięcie katalogu `.next` (stale chunki Turbopack powodowały ChunkLoadError i pętlę reloadów)
+
+## ver 0.6.2 - popup przerwa świąteczna 2026/2027
+
+    popup z informacją o przerwie świątecznej (23.12.2026 – 06.01.2027):
+    - treść: gabinet w Szczecinie oraz Myśliborzu nieczynny, powrót 07.01.2027
+    - popup pokazuje się maks. raz dziennie (localStorage, klucz `closureNotice_20261223`, wartość: data YYYY-MM-DD)
+    - popup przestaje się wyświetlać automatycznie po 07.01.2027
+    - naprawiony błąd React 18 Strict Mode: efekt inicjalizacji i efekt fade-in rozdzielone na dwa osobne useEffect
+    - aby wyłączyć wcześniej: zakomentować `<Popup />` oraz jego import w `app/layout.jsx`
+
 ## ver 0.6.1 - nowa higienistka Roksana Kordalska
 
     dodana nowa higienistka do zespołu (`data/hygieneStaff.json`):

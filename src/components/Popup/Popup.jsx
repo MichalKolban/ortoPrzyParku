@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import styles from "./Popup.module.css";
 
-const STORAGE_KEY = "closureNotice_20261109";
+const STORAGE_KEY = "closureNotice_20261223";
 const FADE_MS = 300;
 
 export const Popup = () => {
@@ -14,15 +14,20 @@ export const Popup = () => {
   const closeBtnRef = useRef(null);
 
   useEffect(() => {
+    if (new Date() > new Date("2027-01-07T23:59:59")) return;
     try {
-      if (sessionStorage.getItem(STORAGE_KEY)) return;
-      sessionStorage.setItem(STORAGE_KEY, "1");
+      const today = new Date().toISOString().slice(0, 10);
+      if (localStorage.getItem(STORAGE_KEY) === today) return;
+      localStorage.setItem(STORAGE_KEY, today);
     } catch {}
-
     setIsOpen(true);
+  }, []);
+
+  useEffect(() => {
+    if (!isOpen) return;
     const raf = requestAnimationFrame(() => setIsVisible(true));
     return () => cancelAnimationFrame(raf);
-  }, []);
+  }, [isOpen]);
 
   useEffect(() => () => clearTimeout(closeTimer.current), []);
 
@@ -80,25 +85,29 @@ export const Popup = () => {
         />
 
         <h2 id="closure-notice-title" className={styles.title}>
-          Uwaga!
+          Drodzy Pacjenci!
         </h2>
 
         <p id="closure-notice-text" className={styles.text}>
-          Drodzy Pacjenci, z przyczyn od nas niezależnych dzisiaj tj.
+          Uprzejmie informujemy, że w dniach
         </p>
-        <p className={styles.date}>09.11.2026</p>
+        <p className={styles.date}>23.12.2026 – 06.01.2027</p>
         <p className={styles.text}>
-          nasz gabinet w Szczecinie jest nieczynny. Za niedogodności
-          przepraszamy.
+          gabinet w Szczecinie oraz Myśliborzu będzie nieczynny z powodu
+          przerwy świątecznej.
         </p>
         <p className={styles.text} style={{ marginTop: "12px" }}>
-          W sprawach pilnych prosimy o kontakt telefoniczny z naszą
-          rejestracją:
+          Zapraszamy ponownie{" "}
+          <span className={styles.returnDate}>07.01.2027</span>{" "}
+          w standardowych godzinach pracy.
+        </p>
+        <p className={styles.text} style={{ marginTop: "20px" }}>
+          Życzymy Państwu zdrowych i spokojnych Świąt!
+        </p>
+        <p className={styles.teamName}>
+          Zespół Ortodoncji Przy Parku
         </p>
         <div className={styles.actions}>
-          <a href="tel:501199124" className={styles.phone}>
-            501-199-124
-          </a>
           <button className={styles.confirmButton} onClick={handleClose}>
             Zamknij
           </button>

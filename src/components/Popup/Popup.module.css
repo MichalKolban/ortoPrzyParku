@@ -113,12 +113,31 @@
   background-color: rgba(17, 128, 195, 0.2);
 }
 
+.returnDate {
+  display: inline-block;
+  padding: 1px 10px 2px;
+  background-color: rgba(17, 128, 195, 0.1);
+  border-radius: 8px;
+  color: var(--darkBlue);
+  font-weight: 600;
+  font-size: 0.95em;
+  vertical-align: baseline;
+}
+
+.teamName {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  color: var(--darkBlue);
+  font-size: 17px;
+  font-weight: 600;
+}
+
 .actions {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 16px;
-  margin-top: 16px;
+  margin-top: 24px;
 }
 
 .confirmButton {
